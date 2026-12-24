@@ -47,7 +47,7 @@ python scripts/merge_rules.py --exclude Network/DNS保护.json Browser/浏览器
 ### PowerShell
 
 - `PowerShell无文件执行防御.json`：拦截 PowerShell / pwsh 的远程下载执行、IEX、编码命令（`-e` / `-enc` / `-EncodedCommand` 等）
-- `PowerShell释放文件保护.json`（含自动处理）：拦截向 `AppData`、`Users\Public`、`Windows\Temp`、`ProgramData` 释放可执行文件、脚本与常见压缩包/镜像，自动放行 `__PSScriptPolicyTest_*.ps1`
+- `PowerShell释放文件保护.json`（含自动处理）：拦截向 `AppData`、`Users\Public`、`Windows\Temp`、`ProgramData` 释放可执行文件、脚本与常见压缩包/镜像，自动放行 `__PSScriptPolicyTest_*.ps1/.psm1`
 - `PowerShell启动脚本保护.json`：保护各作用域 `*profile*.ps1` 启动脚本及用户 `Modules` 目录
 
 ### Network

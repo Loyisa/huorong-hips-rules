@@ -12,6 +12,15 @@
                     "p_cmdline": "*",
                     "montype": 1,
                     "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.psm1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
                 }
             ]
         },
@@ -20,6 +29,15 @@
                 {
                     "res_cmdline": "*",
                     "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.psm1",
                     "action_type": 5,
                     "cmdline": "*",
                     "p_cmdline": "*",
@@ -38,6 +56,15 @@
                     "p_cmdline": "*",
                     "montype": 1,
                     "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.psm1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
                 }
             ]
         },
@@ -46,6 +73,15 @@
                 {
                     "res_cmdline": "*",
                     "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.psm1",
                     "action_type": 5,
                     "cmdline": "*",
                     "p_cmdline": "*",

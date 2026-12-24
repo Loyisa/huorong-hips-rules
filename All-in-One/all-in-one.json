@@ -1154,28 +1154,56 @@
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\powershell.exe",
-                    "res_cmdline": "* -e *",
+                    "res_cmdline": "*powershell.exe -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\powershell.exe",
-                    "res_cmdline": "*/enc *",
+                    "res_cmdline": "*powershell.exe\" -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\powershell.exe",
-                    "res_cmdline": "*/ec *",
+                    "res_cmdline": "*powershell -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\powershell.exe",
-                    "res_cmdline": "*/e *",
+                    "res_cmdline": "* /enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* /ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*powershell.exe /e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*powershell.exe\" /e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*powershell /e *",
                     "log": true
                 }
             ],
@@ -1432,28 +1460,56 @@
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\pwsh.exe",
-                    "res_cmdline": "* -e *",
+                    "res_cmdline": "*pwsh.exe -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\pwsh.exe",
-                    "res_cmdline": "*/enc *",
+                    "res_cmdline": "*pwsh.exe\" -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\pwsh.exe",
-                    "res_cmdline": "*/ec *",
+                    "res_cmdline": "*pwsh -e *",
                     "log": true
                 },
                 {
                     "montype": 0,
                     "action_type": 16,
                     "res_path": "*\\pwsh.exe",
-                    "res_cmdline": "*/e *",
+                    "res_cmdline": "* /enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* /ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*pwsh.exe /e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*pwsh.exe\" /e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*pwsh /e *",
                     "log": true
                 }
             ],
