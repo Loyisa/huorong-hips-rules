@@ -1,0 +1,1118 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 44,
+            "name": "[OvO] 拦截创建Windows保留名文件与目录",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\con",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\con.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\con\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\con",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\con.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\con\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\prn",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\prn.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\prn\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\prn",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\prn.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\prn\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\aux",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\aux.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\aux\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\aux",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\aux.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\aux\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\nul",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\nul.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\nul\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\nul",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\nul.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\nul\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com1.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com1\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com1.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com1\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com2",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com2.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com2",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com2.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com3",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com3.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com3\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com3",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com3.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com3\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com4",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com4.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com4\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com4",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com4.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com4\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com5",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com5.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com5\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com5",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com5.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com5\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com6",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com6.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com6\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com6",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com6.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com6\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com7",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com7.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com7\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com7",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com7.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com7\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com8",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com8.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com8\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com8",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com8.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com8\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com9",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com9.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\com9\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com9",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com9.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\com9\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt1.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt1\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt1.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt1\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt2",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt2.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt2",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt2.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt3",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt3.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt3\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt3",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt3.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt3\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt4",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt4.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt4\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt4",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt4.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt4\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt5",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt5.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt5\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt5",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt5.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt5\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt6",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt6.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt6\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt6",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt6.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt6\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt7",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt7.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt7\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt7",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt7.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt7\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt8",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt8.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt8\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt8",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt8.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt8\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt9",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt9.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\lpt9\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt9",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt9.*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*\\lpt9\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 45,
+            "name": "[OvO] 拦截创建畸形空格与句点目录",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\* \\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*.\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 46,
+            "name": "[OvO] 拦截NTFS隐藏数据流释放高危文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\*:*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 47,
+            "name": "[OvO] 拦截用户注册表符号链接",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\*\\SymbolicLinkValue",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

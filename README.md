@@ -72,6 +72,7 @@ python scripts/merge_rules.py --exclude Network/DNS保护.json Browser/浏览器
 - `UACBypass防御.json`：防御 UAC 注册表劫持（含 `_Classes` 与环境变量/CLR 劫持）、Mock 目录、`RecentViews`、高危 COM CLSID、`cmstp`、`SilentCleanup`
 - `UAC自动提权程序监控.json`：监控 `fodhelper` / `computerdefaults` / `sdclt` / `wsreset` / `eventvwr` 等高危自动提权程序启动（打开事件查看器等自带工具时会提示）
 - `UWP调试持久化保护.json`：防御通过 `DebugInformation` 与 `PackagedAppXDebug` 注入的 UWP 调试器持久化
+- `畸形路径与保留名防御.json`：拦截强行创建 Windows 保留名文件/目录（`CON`/`NUL`/`AUX`/`PRN`/`COM1–9`/`LPT1–9`）、末尾空格/句点目录、NTFS 隐藏数据流（ADS）释放高危文件及用户注册表符号链接
 - `Windows Defender保护.json`（含自动处理）：保护 Defender 排除项、配置与相关系统服务，拦截通过 PowerShell / WMIC / `sc` / `fltmc` / `MpCmdRun` 关闭或篡改 Defender
 
 ### Personal
