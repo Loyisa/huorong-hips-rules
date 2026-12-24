@@ -1,0 +1,46 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 11,
+            "name": "[OvO] 拦截浏览器命令行加载扩展",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*--load-extension*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*--disable-extensions-except*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*--load-extension*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*--disable-extensions-except*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

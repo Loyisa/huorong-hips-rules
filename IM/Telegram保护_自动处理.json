@@ -2,11 +2,11 @@
     "ver": "6.0",
     "tag": "hipsuser_auto",
     "data": {
-        "C:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\AyuGram.exe": {
+        "C:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe": {
             "*": [
                 {
                     "res_cmdline": "*",
-                    "res_path": "C:\\Users\\*\\AppData\\*\\tdata\\*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
                     "action_type": 2,
                     "cmdline": "*",
                     "p_cmdline": "*",
@@ -15,11 +15,24 @@
                 }
             ]
         },
-        "C:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe": {
+        "C:\\Program Files\\Telegram Desktop\\Telegram.exe": {
             "*": [
                 {
                     "res_cmdline": "*",
-                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Telegram Desktop\\Telegram.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
                     "action_type": 2,
                     "cmdline": "*",
                     "p_cmdline": "*",
@@ -32,7 +45,7 @@
             "C:\\Windows\\System32\\svchost.exe": [
                 {
                     "res_cmdline": "*",
-                    "res_path": "C:\\Users\\*\\AppData\\*\\*.ico",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*.ico",
                     "action_type": 2,
                     "cmdline": "*",
                     "p_cmdline": "*",

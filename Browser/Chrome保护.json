@@ -1,0 +1,51 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 1,
+            "name": "[OvO] Chrome用户数据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 2,
+            "name": "[OvO] Chrome策略与防伪装保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Google\\Chrome\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

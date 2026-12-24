@@ -1,0 +1,46 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 43,
+            "name": "[OvO] AyuGram用户数据与防劫持保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\AyuGram.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

@@ -4,8 +4,8 @@
     "data": [
         {
             "procname": "*",
-            "id": 11,
-            "name": "[OvO] Discord用户数据与防注入保护",
+            "id": 13,
+            "name": "[OvO] Discord用户数据保护",
             "cmdline": "*",
             "p_procname": "*",
             "p_cmdline": "*",
@@ -13,28 +13,110 @@
                 {
                     "montype": 1,
                     "action_type": 2,
-                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 1,
                     "action_type": 13,
-                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 14,
+            "name": "[OvO] Discord本体与防注入保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\Update.exe",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 1,
                     "action_type": 13,
-                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 1,
                     "action_type": 13,
-                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\resources\\app.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\Update.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\Discord.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\resources\\app.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
                     "res_cmdline": "*",
                     "log": true
                 }

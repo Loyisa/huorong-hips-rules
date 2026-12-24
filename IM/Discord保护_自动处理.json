@@ -6,8 +6,17 @@
             "*": [
                 {
                     "res_cmdline": "*",
-                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
                     "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "action_type": 13,
                     "cmdline": "*",
                     "p_cmdline": "*",
                     "montype": 1,
@@ -19,8 +28,17 @@
             "*": [
                 {
                     "res_cmdline": "*",
-                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
                     "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "action_type": 13,
                     "cmdline": "*",
                     "p_cmdline": "*",
                     "montype": 1,

@@ -1,0 +1,137 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "C:\\Windows\\explorer.exe",
+            "id": 33,
+            "name": "[OvO] 拦截Win+R运行高危脚本与终端",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmd.exe",
+                    "res_cmdline": "*/c*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmd.exe",
+                    "res_cmdline": "*/k*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*-*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*/*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\mshta.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\conhost.exe",
+                    "res_cmdline": "*headless*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wscript.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cscript.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*powershell*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*pwsh*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*cmd*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*mshta*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\curl.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\curl.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

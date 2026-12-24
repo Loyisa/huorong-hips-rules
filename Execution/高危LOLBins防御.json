@@ -1,0 +1,119 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 34,
+            "name": "[OvO] 拦截Mshta执行",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\mshta.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 35,
+            "name": "[OvO] 拦截Msiexec远程安装",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 36,
+            "name": "[OvO] 拦截高危LOLBins滥用",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\rundll32.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\forfiles.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pcalua.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\MpCmdRun.exe",
+                    "res_cmdline": "*-DownloadFile*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

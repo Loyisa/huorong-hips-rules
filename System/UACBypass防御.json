@@ -1,0 +1,317 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 37,
+            "name": "[OvO] 防御UAC注册表劫持",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\ms-settings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\ms-settings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\mscfile\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\mscfile\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Folder\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Folder\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Folder\\CurVer*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Folder\\CurVer*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\exefile\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\exefile\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\exefile\\shell\\runas\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\exefile\\shell\\runas\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\AppX82a6gwre4fdg3bt635tn5ctqjf8msdd2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\AppX82a6gwre4fdg3bt635tn5ctqjf8msdd2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Launcher.SystemSettings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Launcher.SystemSettings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\*\\SymbolicLinkValue",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\*\\SymbolicLinkValue",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\control.exe*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\windir",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\SystemRoot",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_ENABLE_PROFILING",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_PROFILER",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_PROFILER_PATH",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_ENABLE_PROFILING",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_PROFILER",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_PROFILER_PATH",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\windir",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\SystemRoot",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableLUA",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorAdmin",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\PromptOnSecureDesktop",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 38,
+            "name": "[OvO] 防御UAC目录与COM提权",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows \\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Event Viewer\\RecentViews*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*3E5FC7F9-9A51-4367-9063-A120244FBEC7*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*D2E7041B-2927-42FB-8E9F-7CE93B6DC937*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*A6BFEA43-501F-456F-A845-983D3AD7B8F0*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*FCC74B77-EC3E-4DD8-A80B-008A702075A9*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*17CCA47D-DAE5-4E4A-AC42-CC54E28F334A*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmstp.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\schtasks.exe",
+                    "res_cmdline": "*SilentCleanup*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

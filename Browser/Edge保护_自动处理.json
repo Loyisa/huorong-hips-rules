@@ -1,0 +1,67 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\explorer.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\RuntimeBroker.exe": {
+            "C:\\Windows\\System32\\svchost.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

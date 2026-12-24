@@ -1,0 +1,32 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 25,
+            "name": "[OvO] 保护Hosts文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows\\System32\\drivers\\etc\\hosts",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip\\Parameters\\DataBasePath",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

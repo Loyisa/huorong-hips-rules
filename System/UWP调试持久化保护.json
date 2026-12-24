@@ -1,0 +1,39 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 40,
+            "name": "[OvO] 防御UWP调试持久化",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\ActivatableClasses\\Package\\*\\DebugInformation\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\ActivatableClasses\\Package\\*\\DebugInformation\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\PackagedAppXDebug\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

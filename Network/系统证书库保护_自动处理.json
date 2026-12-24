@@ -1,0 +1,37 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Windows\\System32\\svchost.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\ROOT\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s CryptSvc",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s CryptSvc",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}
