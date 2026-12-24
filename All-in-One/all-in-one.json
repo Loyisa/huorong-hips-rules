@@ -1,0 +1,4372 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 1,
+            "name": "[OvO] Chrome用户数据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 2,
+            "name": "[OvO] Chrome策略与防伪装保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Google\\Chrome\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 3,
+            "name": "[OvO] Edge用户数据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 4,
+            "name": "[OvO] Edge策略保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Microsoft\\Edge\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 5,
+            "name": "[OvO] Firefox用户数据与证书库保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 15,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*\\cert9.db",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 6,
+            "name": "[OvO] Firefox策略与配置保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files\\Mozilla Firefox\\distribution\\policies.json",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files (x86)\\Mozilla Firefox\\distribution\\policies.json",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files\\Mozilla Firefox\\defaults\\pref\\autoconfig.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files (x86)\\Mozilla Firefox\\defaults\\pref\\autoconfig.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files\\Mozilla Firefox\\mozilla.cfg",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files (x86)\\Mozilla Firefox\\mozilla.cfg",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Mozilla\\Firefox\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 7,
+            "name": "[OvO] Helium用户数据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 8,
+            "name": "[OvO] Helium防伪装保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\Application\\chrome.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 9,
+            "name": "[OvO] 拦截浏览器无头模式启动",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*--headless*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*--headless*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\firefox.exe",
+                    "res_cmdline": "*-headless*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 10,
+            "name": "[OvO] 拦截浏览器远程调试启动",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*remote-debugging-*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*remote-debugging-*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\firefox.exe",
+                    "res_cmdline": "*remote-debugging-*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\firefox.exe",
+                    "res_cmdline": "*marionette*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\firefox.exe",
+                    "res_cmdline": "*start-debugger-server*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 11,
+            "name": "[OvO] 拦截浏览器命令行加载扩展",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*--load-extension*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\chrome.exe",
+                    "res_cmdline": "*--disable-extensions-except*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*--load-extension*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msedge.exe",
+                    "res_cmdline": "*--disable-extensions-except*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 12,
+            "name": "[OvO] 保护浏览器快捷方式",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\*Chrome*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\*Chrome*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\*Chrome*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\*Chrome*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\*Microsoft Edge*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\* - Edge.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\*Microsoft Edge*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\*Microsoft Edge*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\*Microsoft Edge*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\* - Edge.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\*Firefox*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\*Firefox*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\*Firefox*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\*Firefox*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\*Helium*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\*Helium*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\*Helium*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\*Helium*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 13,
+            "name": "[OvO] Discord用户数据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 14,
+            "name": "[OvO] Discord本体与防注入保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\Update.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\resources\\app.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\Update.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\Discord.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\resources\\app.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\*\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 15,
+            "name": "[OvO] Telegram用户数据与防劫持保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files*\\Telegram Desktop\\Telegram.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files*\\Telegram Desktop\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 16,
+            "name": "[OvO] Steam隐私与凭据保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 15,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Steam\\local.vdf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 15,
+                    "res_path": "?:\\*Steam\\config\\config.vdf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 15,
+                    "res_path": "?:\\*Steam\\config\\loginusers.vdf",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 17,
+            "name": "[OvO] Steam目录与本体保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\steamui\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\steam.cfg",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\.cef-enable-remote-debugging",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\steam.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\xinput*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\version.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\hid.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\winmm.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\winhttp.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\user32.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\dwmapi.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\dwrite.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\wsock32.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\zlib1.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\steamclient.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\steamclient64.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\tier0_s.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\vstdlib_s.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\bin\\cef\\*\\xinput*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\bin\\cef\\*\\dwmapi.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\bin\\cef\\*\\version.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\*Steam\\bin\\cef\\*\\hid.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Desktop\\*Steam*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Steam.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Windows\\Start Menu\\*\\Steam.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Steam.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\*\\Steam.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Internet Explorer\\Quick Launch\\User Pinned\\TaskBar\\*Steam*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 18,
+            "name": "[OvO] Steam防假红信调试启动",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "?:\\*Steam\\steam.exe",
+                    "res_cmdline": "*-cef-enable-debugging*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "?:\\*Steam\\steam.exe",
+                    "res_cmdline": "*remote-debugging-port*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 19,
+            "name": "[OvO] 拦截Windows PowerShell无文件执行",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*|iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*| iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*;iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*iex(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*'iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-Expression*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*iwr(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-WebRequest*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*irm(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-RestMethod*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Net.WebClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Reflection.Assembly*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*ScriptBlock*Create*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadString*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadFile*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadData*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*HttpClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*XMLHTTP*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Start-BitsTransfer*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Resolve-DnsName*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*NetworkInformation.Ping*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*FromBase64String*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*-EncodedCommand*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -en *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*/enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*/ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*/e *",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 20,
+            "name": "[OvO] 拦截PowerShell 7无文件执行",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*|iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*| iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*;iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*iex(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*'iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-Expression*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*iwr(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-WebRequest*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*irm(*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-RestMethod*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Net.WebClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Reflection.Assembly*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*ScriptBlock*Create*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadString*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadFile*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadData*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*HttpClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*XMLHTTP*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Start-BitsTransfer*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Resolve-DnsName*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*NetworkInformation.Ping*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*FromBase64String*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*-EncodedCommand*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -en *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -e *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*/enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*/ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*/e *",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*\\powershell.exe",
+            "id": 21,
+            "name": "[OvO] 拦截Windows PowerShell释放高危文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*\\pwsh.exe",
+            "id": 22,
+            "name": "[OvO] 拦截PowerShell 7释放高危文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\*\\AppData\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Users\\Public\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\Windows\\Temp\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.scr",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cpl",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.bat",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cmd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vbs",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vbe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.jse",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.wsf",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.hta",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.msi",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.psm1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.lnk",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.sct",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.zip",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.7z",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.rar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.cab",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.iso",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vhd",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.vhdx",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 5,
+                    "res_path": "?:\\ProgramData\\*.gz",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 23,
+            "name": "[OvO] 保护PowerShell启动脚本",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Documents\\*PowerShell\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\OneDrive*\\Documents\\*PowerShell\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows\\System32\\WindowsPowerShell\\*\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows\\SysWOW64\\WindowsPowerShell\\*\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files\\PowerShell\\*\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Program Files (x86)\\PowerShell\\*\\*profile*.ps1",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 24,
+            "name": "[OvO] 保护PowerShell用户模块目录",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\Documents\\*PowerShell\\Modules\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\OneDrive*\\Documents\\*PowerShell\\Modules\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 25,
+            "name": "[OvO] 保护Hosts文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows\\System32\\drivers\\etc\\hosts",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip\\Parameters\\DataBasePath",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 26,
+            "name": "[OvO] 保护系统DNS设置",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip\\Parameters\\Interfaces\\*\\NameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip\\Parameters\\Interfaces\\*\\ProfileNameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip\\Parameters\\NameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip6\\Parameters\\Interfaces\\*\\NameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip6\\Parameters\\Interfaces\\*\\ProfileNameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Tcpip6\\Parameters\\NameServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Dnscache\\Parameters\\DnsPolicyConfig\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Dnscache\\Parameters\\EnableAutoDoh",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\Dnscache\\InterfaceSpecificParameters\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\netsh.exe",
+                    "res_cmdline": "*set*dns*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\netsh.exe",
+                    "res_cmdline": "*add*dns*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Set-DnsClientServerAddress*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Set-DnsClientServerAddress*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Add-DnsClientNrptRule*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Add-DnsClientNrptRule*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Add-DnsClientDohServerAddress*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Add-DnsClientDohServerAddress*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 27,
+            "name": "[OvO] 保护系统代理设置",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyEnable",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyServer",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\AutoConfigURL",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyOverride",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\AutoDetect",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Connections\\WinHttpSettings",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Connections\\DefaultConnectionSettings",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\*Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Connections\\SavedLegacySettings",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 28,
+            "name": "[OvO] 拦截Certutil安装根证书",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\certutil.exe",
+                    "res_cmdline": "*addstore*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\certutil.exe",
+                    "res_cmdline": "*importpfx*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 29,
+            "name": "[OvO] 拦截恶意篡改系统受信任证书库",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\ROOT\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\TrustedPublisher\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\ROOT\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Policies\\Microsoft\\SystemCertificates\\TrustedPublisher\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Microsoft\\EnterpriseCertificates\\Root\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\SOFTWARE\\Microsoft\\EnterpriseCertificates\\TrustedPublisher\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 30,
+            "name": "[OvO] 拦截命令行导出系统凭据",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\reg.exe",
+                    "res_cmdline": "*save*\\sam*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\reg.exe",
+                    "res_cmdline": "*save*\\system*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\reg.exe",
+                    "res_cmdline": "*save*\\security*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\vaultcmd.exe",
+                    "res_cmdline": "*listcreds*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 31,
+            "name": "[OvO] 保护Windows凭据与DPAPI密钥文件",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Credentials\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Vault\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Protect\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Credentials\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\ProgramData\\Microsoft\\Vault\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 32,
+            "name": "[OvO] 保护SSH密钥与配置",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\.ssh\\authorized_keys",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\.ssh\\config",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "C:\\Windows\\explorer.exe",
+            "id": 33,
+            "name": "[OvO] 拦截Win+R运行高危脚本与终端",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmd.exe",
+                    "res_cmdline": "*/c*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmd.exe",
+                    "res_cmdline": "*/k*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*-*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*/*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\mshta.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\conhost.exe",
+                    "res_cmdline": "*headless*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wscript.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cscript.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*powershell*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*pwsh*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*cmd*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*mshta*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wt.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\curl.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\curl.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 34,
+            "name": "[OvO] 拦截Mshta执行",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\mshta.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 35,
+            "name": "[OvO] 拦截Msiexec远程安装",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\msiexec.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 36,
+            "name": "[OvO] 拦截高危LOLBins滥用",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\rundll32.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\forfiles.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\hh.exe",
+                    "res_cmdline": "*\\\\*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pcalua.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\MpCmdRun.exe",
+                    "res_cmdline": "*-DownloadFile*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 37,
+            "name": "[OvO] 防御UAC注册表劫持",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\ms-settings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\ms-settings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\mscfile\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\mscfile\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Folder\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Folder\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Folder\\CurVer*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Folder\\CurVer*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\exefile\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\exefile\\shell\\open\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\exefile\\shell\\runas\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\exefile\\shell\\runas\\command*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\AppX82a6gwre4fdg3bt635tn5ctqjf8msdd2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\AppX82a6gwre4fdg3bt635tn5ctqjf8msdd2\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\Launcher.SystemSettings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\Launcher.SystemSettings\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\*\\SymbolicLinkValue",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\*\\SymbolicLinkValue",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\control.exe*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\windir",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\SystemRoot",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_ENABLE_PROFILING",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_PROFILER",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\COR_PROFILER_PATH",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_ENABLE_PROFILING",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_PROFILER",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\CORECLR_PROFILER_PATH",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\windir",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\SystemRoot",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableLUA",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorAdmin",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\PromptOnSecureDesktop",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 38,
+            "name": "[OvO] 防御UAC目录与COM提权",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Windows \\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Event Viewer\\RecentViews*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*3E5FC7F9-9A51-4367-9063-A120244FBEC7*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*D2E7041B-2927-42FB-8E9F-7CE93B6DC937*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*A6BFEA43-501F-456F-A845-983D3AD7B8F0*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*FCC74B77-EC3E-4DD8-A80B-008A702075A9*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\dllhost.exe",
+                    "res_cmdline": "*17CCA47D-DAE5-4E4A-AC42-CC54E28F334A*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\cmstp.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\schtasks.exe",
+                    "res_cmdline": "*SilentCleanup*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 39,
+            "name": "[OvO] 监控高危自动提权程序启动",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\fodhelper.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\computerdefaults.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sdclt.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wsreset.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\CompMgmtLauncher.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\eventvwr.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\eudcedit.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\slui.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\changepk.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 40,
+            "name": "[OvO] 防御UWP调试持久化",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*_Classes\\ActivatableClasses\\Package\\*\\DebugInformation\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Classes\\ActivatableClasses\\Package\\*\\DebugInformation\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\PackagedAppXDebug\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 41,
+            "name": "[OvO] Windows Defender排除项与配置保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\DisableAntiSpyware",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\DisableAntiVirus",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\PassiveMode",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\Exclusions\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender Security Center\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\Real-Time Protection\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\Features\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\Spynet\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\Windows Defender Exploit Guard\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Add-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Set-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Remove-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*MSFT_MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Add-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Set-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Remove-MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*MSFT_MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wmic.exe",
+                    "res_cmdline": "*MSFT_MpPreference*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\MpCmdRun.exe",
+                    "res_cmdline": "*-RemoveDefinitions*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\MpCmdRun.exe",
+                    "res_cmdline": "*-Restore*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 42,
+            "name": "[OvO] Windows Defender服务防禁用保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WinDefend\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdFilter\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisSvc\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisDrv\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdBoot\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\SecurityHealthService\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\fltmc.exe",
+                    "res_cmdline": "*WdFilter*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sc.exe",
+                    "res_cmdline": "*WinDefend*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sc.exe",
+                    "res_cmdline": "*WdFilter*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sc.exe",
+                    "res_cmdline": "*WdNisSvc*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sc.exe",
+                    "res_cmdline": "*WdBoot*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\sc.exe",
+                    "res_cmdline": "*SecurityHealthService*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 43,
+            "name": "[OvO] AyuGram用户数据与防劫持保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\AyuGram.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\*.dll",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

@@ -1,0 +1,814 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\explorer.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\RuntimeBroker.exe": {
+            "C:\\Windows\\System32\\svchost.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Mozilla Firefox\\firefox.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*\\cert9.db",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*\\cert9.db",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\imput\\Helium\\Application\\chrome.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\OpenSSH\\ssh.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\OpenSSH\\scp.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\OpenSSH\\sftp.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\OpenSSH\\ssh-agent.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\OpenSSH\\ssh-add.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Git\\usr\\bin\\ssh.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Git\\usr\\bin\\ssh-agent.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\.ssh\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\lsass.exe": {
+            "C:\\Windows\\System32\\wininit.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Credentials\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Vault\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Protect\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\ProgramData\\Microsoft\\Credentials\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\ProgramData\\Microsoft\\Vault\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\svchost.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Credentials\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\*\\Microsoft\\Vault\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Microsoft\\Protect\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\ProgramData\\Microsoft\\Credentials\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\ProgramData\\Microsoft\\Vault\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyEnable",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyServer",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyOverride",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\AutoConfigURL",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\AutoDetect",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Connections\\DefaultConnectionSettings",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Connections\\SavedLegacySettings",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\ROOT\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s CryptSvc",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s CryptSvc",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "*\\SOFTWARE\\Microsoft\\SystemCertificates\\AuthRoot\\*",
+                    "action_type": 13,
+                    "cmdline": "C:\\Windows\\system32\\svchost.exe -k NetworkService -p",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\AyuGram.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\ProgramData\\*\\Discord\\app-*\\Discord.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\settings.json",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\Telegram.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Telegram Desktop\\Telegram.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Telegram Desktop\\Telegram.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\PowerShell\\*\\pwsh.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\PowerShell\\*\\pwsh.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Steam\\steam.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamui\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steam.exe",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\zlib1.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamclient.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamclient64.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\tier0_s.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\vstdlib_s.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Steam\\local.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\config\\config.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\config\\loginusers.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\*\\MsMpEng.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Windows Defender\\MsMpEng.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

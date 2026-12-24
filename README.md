@@ -11,6 +11,13 @@
 1. 在「自定义规则」中导入主规则（`*.json`）。
 2. 如果有配套的 `*_自动处理.json`，切到「自动处理」中导入。
 
+想一次性全导可以直接用 `All-in-One/all-in-one.json` 和 `All-in-One/all-in-one_自动处理.json`（不含 `Personal/`），也可以运行合并脚本按需排除不需要的目录或文件：
+
+```bash
+python scripts/merge_rules.py
+python scripts/merge_rules.py --exclude Network/DNS保护.json Browser/浏览器无头模式防御.json
+```
+
 ## 规则说明
 
 ### Browser
