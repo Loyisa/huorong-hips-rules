@@ -1,0 +1,60 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 52,
+            "name": "[OvO] 保护ComSpec与PATHEXT环境变量",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\ComSpec",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Environment\\PATHEXT",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\ComSpec",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_USERS\\*\\Volatile Environment\\PATHEXT",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Control\\Session Manager\\Environment\\ComSpec",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 2,
+                    "action_type": 13,
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Control\\Session Manager\\Environment\\PATHEXT",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 49,
+            "name": "[OvO] 拦截删除系统备份与卷影副本",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wbadmin.exe",
+                    "res_cmdline": "*delete*backup*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wbadmin.exe",
+                    "res_cmdline": "*delete*catalog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wbadmin.exe",
+                    "res_cmdline": "*delete*systemstatebackup*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Win32_ShadowCopy*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Win32_ShadowCopy*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        },
+        {
+            "procname": "*",
+            "id": 50,
+            "name": "[OvO] 拦截清空Windows事件日志",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wevtutil.exe",
+                    "res_cmdline": "* cl *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\wevtutil.exe",
+                    "res_cmdline": "*clear-log*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Clear-EventLog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Remove-EventLog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*ClearLog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Clear-EventLog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Remove-EventLog*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*ClearLog*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}
