@@ -1,0 +1,45 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Program Files\\PowerShell\\7\\pwsh.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\SysWOW64\\WindowsPowerShell\\v1.0\\powershell.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Temp\\__PSScriptPolicyTest_*.ps1",
+                    "action_type": 5,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

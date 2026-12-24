@@ -1,0 +1,138 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\imput\\Helium\\Application\\chrome.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Mozilla Firefox\\firefox.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\*\\cert9.db",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\explorer.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\*\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Windows\\System32\\RuntimeBroker.exe": {
+            "C:\\Windows\\System32\\svchost.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\JumpListIcons*\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\imput\\Helium\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Google\\Chrome\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\*\\Notification Resources\\*.tmp",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

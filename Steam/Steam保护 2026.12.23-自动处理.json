@@ -1,0 +1,100 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Program Files (x86)\\Steam\\steam.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamui\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steam.exe",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\zlib1.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamclient.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\steamclient64.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\tier0_s.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\vstdlib_s.dll",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Steam\\local.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\config\\config.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\*Steam\\config\\loginusers.vdf",
+                    "action_type": 15,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

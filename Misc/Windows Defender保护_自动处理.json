@@ -1,0 +1,50 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\*\\MsMpEng.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Windows Defender\\MsMpEng.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows Defender\\*",
+                    "action_type": 13,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

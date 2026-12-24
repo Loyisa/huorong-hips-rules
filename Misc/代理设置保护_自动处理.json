@@ -1,0 +1,46 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Windows\\System32\\svchost.exe": {
+            "C:\\Windows\\System32\\services.exe": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyEnable",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyServer",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ProxyOverride",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "HKEY_USERS\\*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\AutoConfigURL",
+                    "action_type": 13,
+                    "cmdline": "*-s WinHttpAutoProxySvc*",
+                    "p_cmdline": "*",
+                    "montype": 2,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

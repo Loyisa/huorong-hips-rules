@@ -1,0 +1,46 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Windows\\System32\\cmd.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+                    "action_type": 16,
+                    "cmdline": "*Microsoft Visual Studio*\\VC\\Auxiliary\\Build\\vcvars*.bat*",
+                    "p_cmdline": "*",
+                    "montype": 0,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                    "action_type": 16,
+                    "cmdline": "*Microsoft Visual Studio*\\VC\\Auxiliary\\Build\\vcvars*.bat*",
+                    "p_cmdline": "*",
+                    "montype": 0,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+                    "action_type": 16,
+                    "cmdline": "*Microsoft Visual Studio*\\Common7\\Tools\\VsDevCmd.bat*",
+                    "p_cmdline": "*",
+                    "montype": 0,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                    "action_type": 16,
+                    "cmdline": "*Microsoft Visual Studio*\\Common7\\Tools\\VsDevCmd.bat*",
+                    "p_cmdline": "*",
+                    "montype": 0,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

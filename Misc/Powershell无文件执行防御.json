@@ -1,0 +1,396 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 20,
+            "name": "[OvO] 拦截PowerShell无文件执行",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*http://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*https://*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*|iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*| iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*'iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-Expression*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-WebRequest*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*\"irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Invoke-RestMethod*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Reflection.Assembly*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*ScriptBlock*Create*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadString*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadFile*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*DownloadData*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*HttpClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*XMLHTTP*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Start-BitsTransfer*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*Resolve-DnsName*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*NetworkInformation.Ping*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*FromBase64String*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "*-EncodedCommand*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\powershell.exe",
+                    "res_cmdline": "* -ec *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*|iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*| iex*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*'iex *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-Expression*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"iwr *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-WebRequest*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*\"irm *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Invoke-RestMethod*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Reflection.Assembly*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*ScriptBlock*Create*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadString*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadFile*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*DownloadData*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*HttpClient*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*XMLHTTP*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Start-BitsTransfer*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*Resolve-DnsName*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*NetworkInformation.Ping*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*FromBase64String*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "*-EncodedCommand*",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -enc *",
+                    "log": true
+                },
+                {
+                    "montype": 0,
+                    "action_type": 16,
+                    "res_path": "*\\pwsh.exe",
+                    "res_cmdline": "* -ec *",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}

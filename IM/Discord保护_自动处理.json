@@ -1,0 +1,32 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser_auto",
+    "data": {
+        "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\ProgramData\\*\\Discord\\app-*\\Discord.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        }
+    }
+}

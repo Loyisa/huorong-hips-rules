@@ -1,0 +1,46 @@
+{
+    "ver": "6.0",
+    "tag": "hipsuser",
+    "data": [
+        {
+            "procname": "*",
+            "id": 11,
+            "name": "[OvO] Discord用户数据与防注入保护",
+            "cmdline": "*",
+            "p_procname": "*",
+            "p_cmdline": "*",
+            "policies": [
+                {
+                    "montype": 1,
+                    "action_type": 2,
+                    "res_path": "C:\\Users\\*\\AppData\\Roaming\\Discord\\*",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\index.js",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\modules\\discord_desktop_core*\\*\\discord_desktop_core.asar",
+                    "res_cmdline": "*",
+                    "log": true
+                },
+                {
+                    "montype": 1,
+                    "action_type": 13,
+                    "res_path": "C:\\Users\\*\\AppData\\Local\\Discord\\app-*\\Discord.exe",
+                    "res_cmdline": "*",
+                    "log": true
+                }
+            ],
+            "power": 1,
+            "treatment": 1
+        }
+    ]
+}
