@@ -172,42 +172,42 @@
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WinDefend\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WinDefend\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdFilter\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdFilter\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisSvc\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisSvc\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisDrv\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdNisDrv\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdBoot\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\WdBoot\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
                 {
                     "montype": 2,
                     "action_type": 13,
-                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\SecurityHealthService\\*",
+                    "res_path": "HKEY_LOCAL_MACHINE\\SYSTEM\\*ControlSet*\\Services\\SecurityHealthService\\Start",
                     "res_cmdline": "*",
                     "log": true
                 },
