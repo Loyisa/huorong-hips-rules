@@ -224,6 +224,32 @@
                 }
             ]
         },
+        "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\*\\msedgewebview2.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\OneAuth\\WebView2\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
+        "C:\\Program Files\\Microsoft\\EdgeWebView\\Application\\*\\msedgewebview2.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\Edge\\User Data\\OneAuth\\WebView2\\*",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
         "C:\\Program Files\\Mozilla Firefox\\firefox.exe": {
             "*": [
                 {
