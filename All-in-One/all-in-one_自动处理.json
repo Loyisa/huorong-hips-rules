@@ -65,6 +65,42 @@
                     "p_cmdline": "*",
                     "montype": 1,
                     "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Telegram Desktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
                 }
             ]
         },
@@ -136,6 +172,15 @@
                 {
                     "res_cmdline": "*",
                     "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\Discord\\*.ico",
                     "action_type": 2,
                     "cmdline": "*",
                     "p_cmdline": "*",

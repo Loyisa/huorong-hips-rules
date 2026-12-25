@@ -24,6 +24,28 @@
                 }
             ]
         },
+        "C:\\Windows\\explorer.exe": {
+            "*": [
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Local\\Microsoft\\WinGet\\Packages\\RadolynLabs.AyuGramDesktop_Microsoft.Winget.*\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                },
+                {
+                    "res_cmdline": "*",
+                    "res_path": "?:\\Users\\*\\AppData\\Roaming\\AyuGramDesktop\\tdata\\*.ico",
+                    "action_type": 2,
+                    "cmdline": "*",
+                    "p_cmdline": "*",
+                    "montype": 1,
+                    "treatment": 0
+                }
+            ]
+        },
         "C:\\Windows\\System32\\RuntimeBroker.exe": {
             "C:\\Windows\\System32\\svchost.exe": [
                 {
